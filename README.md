@@ -18,3 +18,6 @@ The codebase has also been migrated from **C++ to Python**, allowing users to ru
 - **Others**
 
 ## To Run 
+```bash
+python3 plot_mv_vs_ef.py --E-chi 50.0 --n-mc 6000
+```
