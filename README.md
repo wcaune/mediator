@@ -12,7 +12,7 @@ This repository provides a simplified version of that workflow, focusing on comp
 The codebase has also been migrated from **C++ to Python**, allowing users to run studies immediately without dealing with compilation or build-system debugging. This tool is intended for quick estimations across several HEP experiments, including:
 
 - **NOvA**
-- **DUNE 2x2**
+- **DUNE 2x2, SAND and NDLAr**
 - **ProtoDUNEs**
 - **Future Muon Collider**
 - **Others**
